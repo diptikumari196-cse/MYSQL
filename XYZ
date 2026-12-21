@@ -1,0 +1,15 @@
+-- create
+CREATE TABLE xyz (
+  Id int,
+  name varchar(15),
+  salary varchar(10)
+);
+
+-- insert
+INSERT INTO xyz(Id,name,salary) VALUES (1, 'adam', '2500');
+INSERT INTO xyz(Id,name,salary) VALUES (2, 'bob', '3000');
+INSERT INTO xyz(Id,name,salary) VALUES (3, 'casey', '4000');
+
+-- fetch 
+SELECT * FROM xyz;
+GO
